@@ -1,0 +1,9 @@
+[package]
+name = "ded-moroz-new-year-run"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+macroquad = "0.4"
+midly = { version = "0.5.3", default-features = false, features = ["std"] }
+rodio = { version = "0.20.1", default-features = false, features = ["vorbis"] }
